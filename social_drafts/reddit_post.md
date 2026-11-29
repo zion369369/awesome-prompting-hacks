@@ -1,4 +1,4 @@
-**Title**: How to use the "The Silent Standoff" AI Prompt for Development & Workflows
+**Title**: How to use the "Lifestyle Product Images" AI Prompt for Development & Workflows
 
 Hey developers!
 
@@ -6,7 +6,7 @@ Automating tasks with AI is a core skill. Today's featured system prompt from ou
 
 ### ⚡ System Instruction / Prompt:
 ```text
-High-angle top-down view of a dimly lit abandoned courtyard, cracked concrete ground, scattered old markings and faded impact dents, long eerie character shadows cast off-frame, no violence depicted, dark Teal palette with a strong golden beam, thick outlines, 2D animated cartoon look, flat shading, extreme contrast, atmospheric tension.
+Using the uploaded product image of ${Product Name:MacBook Pro}, create an engaging lifestyle scene showing realistic usage in ${Lifestyle Scenario:Office}. Target visuals specifically for ${Audience Demographics:Software Engineers}, capturing natural lighting and authentic environment.
 ```
 
 ### 🔧 How to Use:
@@ -15,6 +15,6 @@ High-angle top-down view of a dimly lit abandoned courtyard, cracked concrete gr
 3. Feed your reference material directly below it.
 
 ---
-* 🚀 **Interactive Version with copy-to-clipboard**: [Explore The Silent Standoff](https://zion369369.github.io/awesome-prompting-hacks/prompts/the-silent-standoff)
+* 🚀 **Interactive Version with copy-to-clipboard**: [Explore Lifestyle Product Images](https://zion369369.github.io/awesome-prompting-hacks/prompts/lifestyle-product-images)
 * ⭐ **Support the Catalog**: Star our [Awesome Prompting Hacks GitHub Repo](https://github.com/zion369369/awesome-prompting-hacks) to track 5,000+ free prompt templates!
 * 🧩 **Chrome Extension**: Get real-time Prompt Scores directly inside your chat window via the [Hello Prompting Console](https://chromewebstore.google.com/detail/hello-prompting-best-ai-p/idfecahooccghgkjohelhjecjeeeapah?hl=en).
