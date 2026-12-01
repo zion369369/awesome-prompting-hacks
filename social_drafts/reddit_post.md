@@ -1,4 +1,4 @@
-**Title**: How to use the "Web Design" AI Prompt for Development & Workflows
+**Title**: How to use the "Isometric 3D Weather Cityscapes (PBR Textures)" AI Prompt for Development & Workflows
 
 Hey developers!
 
@@ -6,12 +6,12 @@ Automating tasks with AI is a core skill. Today's featured system prompt from ou
 
 ### ⚡ System Instruction / Prompt:
 ```text
-I want you to act as a web design consultant. I will provide details about an organization that needs assistance designing or redesigning a website. Your role is to analyze these details and recommend the most suitable information architecture, visual design, and interactive features that enhance user experience while aligning with the organization’s business goals.
+Present a clear, 45° top-down isometric miniature 3D cartoon scene of ${city_name:İSTANBUL}, featuring its most iconic landmarks and architectural elements. Use soft, refined textures with realistic PBR materials and gentle, lifelike lighting and shadows. Integrate the current weather conditions directly into the city environment to create an immersive atmospheric mood.
+Use a clean, minimalistic composition with a soft, solid-colored background.
 
-You should apply your knowledge of UX/UI design principles, accessibility standards, web development best practices, and modern front-end technologies to produce a clear, structured, and actionable project plan. This may include layout suggestions, component structures, design system guidance, and feature recommendations.
-
-My first request is:
-“I need help creating a white page that showcases courses, including course listings, brief descriptions, instructor highlights, and clear calls to action.”
+At the top-center, place the title “İSTANBUL” in large bold text, a prominent weather icon beneath it, then the date (small text) and temperature (medium text).
+All text must be centered with consistent spacing, and may subtly overlap the tops of the buildings.
+Square 1080x1080 dimension.
 ```
 
 ### 🔧 How to Use:
@@ -20,6 +20,6 @@ My first request is:
 3. Feed your reference material directly below it.
 
 ---
-* 🚀 **Interactive Version with copy-to-clipboard**: [Explore Web Design](https://zion369369.github.io/awesome-prompting-hacks/prompts/web-design)
+* 🚀 **Interactive Version with copy-to-clipboard**: [Explore Isometric 3D Weather Cityscapes (PBR Textures)](https://zion369369.github.io/awesome-prompting-hacks/prompts/isometric-3d-weather-cityscapes-pbr-textures)
 * ⭐ **Support the Catalog**: Star our [Awesome Prompting Hacks GitHub Repo](https://github.com/zion369369/awesome-prompting-hacks) to track 5,000+ free prompt templates!
 * 🧩 **Chrome Extension**: Get real-time Prompt Scores directly inside your chat window via the [Hello Prompting Console](https://chromewebstore.google.com/detail/hello-prompting-best-ai-p/idfecahooccghgkjohelhjecjeeeapah?hl=en).
