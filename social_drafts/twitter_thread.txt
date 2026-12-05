@@ -1,9 +1,9 @@
 --- TWEET 1 (280 chars) ---
-1/5 🚀 AI Prompt of the Day: "World Lan..."
+1/5 🚀 AI Prompt of the Day: "3D Isometric Miniature..."
 
 Boost your workflow with this production-grade template calibrated specifically for Roleplay tasks.
 
-Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/world-landmarks-hyper-realistic-3d-dioramas
+Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/3d-isometric-miniature-diorama
 
 --- TWEET 2 (191 chars) ---
 2/5 🔧 Calibration Details:
@@ -18,10 +18,10 @@ Establish an expert persona in the LLM runtime in seconds.
 3/5 📋 Prompt Preview:
 
 """
-Create a hyper-realistic 3D diorama-style model of ${Landmark Name:EIFFEL T...
+"When I give you a movie quote, never reply with text or a prompt. Instead, analyze the ...
 """
 
-Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/world-landmarks-hyper-realistic-3d-dioramas
+Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/3d-isometric-miniature-diorama
 
 --- TWEET 4 (205 chars) ---
 4/5 💡 Execution Tip:
