@@ -1,9 +1,9 @@
 --- TWEET 1 (280 chars) ---
-1/5 🚀 AI Prompt of the Day: "3D Isometric Miniature..."
+1/5 🚀 AI Prompt of the Day: "Architectural Ske..."
 
 Boost your workflow with this production-grade template calibrated specifically for Roleplay tasks.
 
-Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/3d-isometric-miniature-diorama
+Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/architectural-sketch-markup-overlay
 
 --- TWEET 2 (191 chars) ---
 2/5 🔧 Calibration Details:
@@ -18,10 +18,10 @@ Establish an expert persona in the LLM runtime in seconds.
 3/5 📋 Prompt Preview:
 
 """
-"When I give you a movie quote, never reply with text or a prompt. Instead, analyze the ...
+Based on the source image, overlay an architect's busy working process onto the ent...
 """
 
-Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/3d-isometric-miniature-diorama
+Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/architectural-sketch-markup-overlay
 
 --- TWEET 4 (205 chars) ---
 4/5 💡 Execution Tip:
