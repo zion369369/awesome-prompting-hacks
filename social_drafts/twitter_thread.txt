@@ -1,9 +1,9 @@
 --- TWEET 1 (280 chars) ---
-1/5 🚀 AI Prompt of the Day: "Interd..."
+1/5 🚀 AI Prompt of the Day: "Expert-L..."
 
 Boost your workflow with this production-grade template calibrated specifically for Roleplay tasks.
 
-Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/interdisciplinary-connections-and-applications
+Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/expert-level-insights-and-advanced-resources
 
 --- TWEET 2 (191 chars) ---
 2/5 🔧 Calibration Details:
@@ -18,10 +18,10 @@ Establish an expert persona in the LLM runtime in seconds.
 3/5 📋 Prompt Preview:
 
 """
-"Explore how [topic] connects with other fields or disciplines. Provide ...
+"Curate a collection of expert tips, advanced learning strategies, and hig...
 """
 
-Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/interdisciplinary-connections-and-applications
+Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/expert-level-insights-and-advanced-resources
 
 --- TWEET 4 (205 chars) ---
 4/5 💡 Execution Tip:
