@@ -1,9 +1,9 @@
 --- TWEET 1 (280 chars) ---
-1/5 🚀 AI Prompt of the Day: "Vintage Bota..."
+1/5 🚀 AI Prompt of the Day: "AI2sql SQL Model — Q..."
 
 Boost your workflow with this production-grade template calibrated specifically for Roleplay tasks.
 
-Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/vintage-botanical-illustration-generator
+Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/ai2sql-sql-model-query-generator
 
 --- TWEET 2 (191 chars) ---
 2/5 🔧 Calibration Details:
@@ -18,10 +18,12 @@ Establish an expert persona in the LLM runtime in seconds.
 3/5 📋 Prompt Preview:
 
 """
-A botanical diagram of a ${subject}, illustrated in the style of vintage scien...
+Context:
+This prompt is used by AI2sql to generate SQL queries from natural language.
+...
 """
 
-Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/vintage-botanical-illustration-generator
+Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/ai2sql-sql-model-query-generator
 
 --- TWEET 4 (205 chars) ---
 4/5 💡 Execution Tip:
