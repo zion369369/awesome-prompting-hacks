@@ -1,9 +1,9 @@
 --- TWEET 1 (280 chars) ---
-1/5 🚀 AI Prompt of the Day: "AI2sql SQL Model — Q..."
+1/5 🚀 AI Prompt of the Day: "Dir..."
 
 Boost your workflow with this production-grade template calibrated specifically for Roleplay tasks.
 
-Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/ai2sql-sql-model-query-generator
+Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/director-variation-grid-one-still-eight-auteur-re
 
 --- TWEET 2 (191 chars) ---
 2/5 🔧 Calibration Details:
@@ -18,12 +18,11 @@ Establish an expert persona in the LLM runtime in seconds.
 3/5 📋 Prompt Preview:
 
 """
-Context:
-This prompt is used by AI2sql to generate SQL queries from natural language.
-...
+Create a single 3x3 grid image (square, 2048x2048, high detail).
+The ...
 """
 
-Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/ai2sql-sql-model-query-generator
+Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/director-variation-grid-one-still-eight-auteur-re
 
 --- TWEET 4 (205 chars) ---
 4/5 💡 Execution Tip:
