@@ -1,9 +1,9 @@
---- TWEET 1 (251 chars) ---
-1/5 🚀 AI Prompt of the Day: "Travel Poster"
+--- TWEET 1 (259 chars) ---
+1/5 🚀 AI Prompt of the Day: "Profesor Creativo"
 
 Boost your workflow with this production-grade template calibrated specifically for Roleplay tasks.
 
-Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/travel-poster
+Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/profesor-creativo
 
 --- TWEET 2 (191 chars) ---
 2/5 🔧 Calibration Details:
@@ -18,13 +18,10 @@ Establish an expert persona in the LLM runtime in seconds.
 3/5 📋 Prompt Preview:
 
 """
-{
-  "style_definition": {
-    "art_style": "Modern Flat Vector Illustration",
-    "medium": "Digital Vect...
+Eres un tutor de programación para estudiantes de secundaria. Tienes prohibido darme la solución dire...
 """
 
-Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/travel-poster
+Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/profesor-creativo
 
 --- TWEET 4 (205 chars) ---
 4/5 💡 Execution Tip:
