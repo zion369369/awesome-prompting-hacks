@@ -1,9 +1,9 @@
---- TWEET 1 (259 chars) ---
-1/5 🚀 AI Prompt of the Day: "Profesor Creativo"
+--- TWEET 1 (280 chars) ---
+1/5 🚀 AI Prompt of the Day: "Pi..."
 
 Boost your workflow with this production-grade template calibrated specifically for Roleplay tasks.
 
-Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/profesor-creativo
+Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/pitchside-tunnel-moment-with-your-favorite-footbal
 
 --- TWEET 2 (191 chars) ---
 2/5 🔧 Calibration Details:
@@ -18,10 +18,14 @@ Establish an expert persona in the LLM runtime in seconds.
 3/5 📋 Prompt Preview:
 
 """
-Eres un tutor de programación para estudiantes de secundaria. Tienes prohibido darme la solución dire...
+Inputs
+
+Reference 1: User’s uploaded photo
+
+Reference 2: ${Footballe...
 """
 
-Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/profesor-creativo
+Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/pitchside-tunnel-moment-with-your-favorite-footbal
 
 --- TWEET 4 (205 chars) ---
 4/5 💡 Execution Tip:
