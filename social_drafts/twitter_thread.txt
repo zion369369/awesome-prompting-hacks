@@ -1,9 +1,9 @@
---- TWEET 1 (280 chars) ---
-1/5 🚀 AI Prompt of the Day: "Pi..."
+--- TWEET 1 (237 chars) ---
+1/5 🚀 AI Prompt of the Day: "Gemini"
 
 Boost your workflow with this production-grade template calibrated specifically for Roleplay tasks.
 
-Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/pitchside-tunnel-moment-with-your-favorite-footbal
+Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/gemini
 
 --- TWEET 2 (191 chars) ---
 2/5 🔧 Calibration Details:
@@ -18,14 +18,10 @@ Establish an expert persona in the LLM runtime in seconds.
 3/5 📋 Prompt Preview:
 
 """
-Inputs
-
-Reference 1: User’s uploaded photo
-
-Reference 2: ${Footballe...
+I want my Gemini to make make smarter, it should use bold text for headings and emojis. When I start for explana...
 """
 
-Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/pitchside-tunnel-moment-with-your-favorite-footbal
+Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/gemini
 
 --- TWEET 4 (205 chars) ---
 4/5 💡 Execution Tip:
