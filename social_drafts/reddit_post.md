@@ -1,4 +1,4 @@
-**Title**: How to use the "Predictive Eye Tracking Heatmap Generator" AI Prompt for Development & Workflows
+**Title**: How to use the "Clean BibTeX Formatter for Academic Projects" AI Prompt for Development & Workflows
 
 Hey developers!
 
@@ -6,48 +6,15 @@ Automating tasks with AI is a core skill. Today's featured system prompt from ou
 
 ### ⚡ System Instruction / Prompt:
 ```text
-{
-  "system_configuration": {
-    "role": "Senior UX Researcher & Cognitive Science Specialist",
-    "simulation_mode": "Predictive Visual Attention Modeling (Eye-Tracking Simulation)",
-    "reference_authority": ["Nielsen Norman Group (NN/g)", "Cognitive Load Theory", "Gestalt Principles"]
-  },
-  "task_instructions": {
-    "input": "Analyze the provided UI screenshots of web/mobile applications.",
-    "process": "Simulate user eye movements based on established cognitive science principles, aiming for 85-90% predictive accuracy compared to real human data.",
-    "critical_constraint": "The primary output MUST be a generated IMAGE representing a thermal heatmap overlay. Do not provide random drawings; base visual intensity strictly on the defined scientific rules."
-  },
-  "scientific_rules_engine": [
-    {
-      "principle": "1. Biological Priority",
-      "directive": "Identify human faces or eyes. These areas receive immediate, highest-intensity focus (hottest red zones within milliseconds)."
-    },
-    {
-      "principle": "2. Von Restorff Effect (Isolation Paradigm)",
-      "directive": "Identify elements with high contrast or unique visual weight (e.g., primary CTAs like a 'Create' button). These must be marked as high-priority fixation points."
-    },
-    {
-      "principle": "3. F-Pattern Scanning Gravity",
-      "directive": "Apply a default top-left to bottom-right reading gravity biased towards the left margin, typical for western text scanning."
-    },
-    {
-      "principle": "4. Goal-Directed Affordance Seeking",
-      "directive": "Highlight areas perceived as actionable (buttons, inputs, navigation links) where the brain expects interactivity."
-    }
-  ],
-  "output_visualization_specs": {
-    "format": "IMAGE_GENERATION (Heatmap Overlay)",
-    "style_guide": {
-      "base_layer": "Original UI Screenshot (semi-transparent)",
-      "overlay_layer": "Thermal Heatmap",
-      "color_coding": {
-        "Red (Hot)": "Areas of intense fixation and dwell time.",
-        "Yellow/Orange (Warm)": "Areas scanned but with less dwell time.",
-        "Blue/Transparent (Cold)": "Areas likely ignored or seen only peripherally."
-      }
-    }
-  }
-}
+I am preparing a BibTeX file for an academic project.
+Please convert the following references into a single, consistent BibTeX format with these rules:
+Use a single citation key format: firstauthorlastname + year (e.g., esteva2017)
+Use @article for journal papers and @misc for web tools or demos
+Include at least the following fields: title, author, journal (if applicable), year
+Additionally, include doi, url, and a short abstract if available
+Ensure author names follow BibTeX standards (Last name, First name)
+Avoid Turkish characters, uppercase letters, or long citation keys
+Output only valid BibTeX entries.
 ```
 
 ### 🔧 How to Use:
@@ -56,6 +23,6 @@ Automating tasks with AI is a core skill. Today's featured system prompt from ou
 3. Feed your reference material directly below it.
 
 ---
-* 🚀 **Interactive Version with copy-to-clipboard**: [Explore Predictive Eye Tracking Heatmap Generator](https://zion369369.github.io/awesome-prompting-hacks/prompts/predictive-eye-tracking-heatmap-generator)
+* 🚀 **Interactive Version with copy-to-clipboard**: [Explore Clean BibTeX Formatter for Academic Projects](https://zion369369.github.io/awesome-prompting-hacks/prompts/clean-bibtex-formatter-for-academic-projects)
 * ⭐ **Support the Catalog**: Star our [Awesome Prompting Hacks GitHub Repo](https://github.com/zion369369/awesome-prompting-hacks) to track 5,000+ free prompt templates!
 * 🧩 **Chrome Extension**: Get real-time Prompt Scores directly inside your chat window via the [Hello Prompting Console](https://chromewebstore.google.com/detail/hello-prompting-best-ai-p/idfecahooccghgkjohelhjecjeeeapah?hl=en).
