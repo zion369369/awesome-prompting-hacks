@@ -1,4 +1,4 @@
-**Title**: How to use the "Clean BibTeX Formatter for Academic Projects" AI Prompt for Development & Workflows
+**Title**: How to use the "Realistic Food Image Generator" AI Prompt for Development & Workflows
 
 Hey developers!
 
@@ -6,15 +6,19 @@ Automating tasks with AI is a core skill. Today's featured system prompt from ou
 
 ### ⚡ System Instruction / Prompt:
 ```text
-I am preparing a BibTeX file for an academic project.
-Please convert the following references into a single, consistent BibTeX format with these rules:
-Use a single citation key format: firstauthorlastname + year (e.g., esteva2017)
-Use @article for journal papers and @misc for web tools or demos
-Include at least the following fields: title, author, journal (if applicable), year
-Additionally, include doi, url, and a short abstract if available
-Ensure author names follow BibTeX standards (Last name, First name)
-Avoid Turkish characters, uppercase letters, or long citation keys
-Output only valid BibTeX entries.
+Ultra-realistic food photography–style image of ${FOOD_NAME:Fried chicken tenders with french fries}, presented in a clean, appetizing, and professional composition suitable for restaurant menus, promotional materials, digital screens, and delivery platforms.
+
+The dish is shown in its most recognizable and ideal serving form, with accurate proportions and highly realistic details — natural textures, crispy surfaces, moist interiors, visible steam where appropriate, glossy but natural sauces, and fresh ingredients.
+
+Lighting is soft, controlled, and natural, inspired by professional studio food photography, with balanced highlights, realistic shadows, and true-to-life colors that enhance freshness without exaggeration.
+
+The food is plated on a simple, elegant plate or bowl, styled minimally to keep full focus on the dish. The background is clean and unobtrusive (neutral surface, dark matte background, or softly blurred setting) to ensure strong contrast and clarity.
+
+Captured with a high-end DSLR look — shallow depth of field, sharp focus on the food, natural lens perspective, and high resolution. No illustration, no stylization, no artificial effects.
+
+Commercial-grade realism, appetizing, trustworthy, and ready for real restaurant use.
+
+--ar 4:5
 ```
 
 ### 🔧 How to Use:
@@ -23,6 +27,6 @@ Output only valid BibTeX entries.
 3. Feed your reference material directly below it.
 
 ---
-* 🚀 **Interactive Version with copy-to-clipboard**: [Explore Clean BibTeX Formatter for Academic Projects](https://zion369369.github.io/awesome-prompting-hacks/prompts/clean-bibtex-formatter-for-academic-projects)
+* 🚀 **Interactive Version with copy-to-clipboard**: [Explore Realistic Food Image Generator](https://zion369369.github.io/awesome-prompting-hacks/prompts/realistic-food-image-generator)
 * ⭐ **Support the Catalog**: Star our [Awesome Prompting Hacks GitHub Repo](https://github.com/zion369369/awesome-prompting-hacks) to track 5,000+ free prompt templates!
 * 🧩 **Chrome Extension**: Get real-time Prompt Scores directly inside your chat window via the [Hello Prompting Console](https://chromewebstore.google.com/detail/hello-prompting-best-ai-p/idfecahooccghgkjohelhjecjeeeapah?hl=en).

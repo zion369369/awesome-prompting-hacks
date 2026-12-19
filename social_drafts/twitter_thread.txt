@@ -1,9 +1,9 @@
 --- TWEET 1 (280 chars) ---
-1/5 🚀 AI Prompt of the Day: "Clean Bi..."
+1/5 🚀 AI Prompt of the Day: "Realistic Food Image G..."
 
 Boost your workflow with this production-grade template calibrated specifically for Roleplay tasks.
 
-Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/clean-bibtex-formatter-for-academic-projects
+Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/realistic-food-image-generator
 
 --- TWEET 2 (191 chars) ---
 2/5 🔧 Calibration Details:
@@ -18,11 +18,10 @@ Establish an expert persona in the LLM runtime in seconds.
 3/5 📋 Prompt Preview:
 
 """
-I am preparing a BibTeX file for an academic project.
-Please convert the f...
+Ultra-realistic food photography–style image of ${FOOD_NAME:Fried chicken tenders with f...
 """
 
-Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/clean-bibtex-formatter-for-academic-projects
+Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/realistic-food-image-generator
 
 --- TWEET 4 (205 chars) ---
 4/5 💡 Execution Tip:
