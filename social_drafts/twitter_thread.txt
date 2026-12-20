@@ -1,9 +1,9 @@
---- TWEET 1 (280 chars) ---
-1/5 🚀 AI Prompt of the Day: "Realistic Food Image G..."
+--- TWEET 1 (271 chars) ---
+1/5 🚀 AI Prompt of the Day: "Urban Casual Confidence"
 
 Boost your workflow with this production-grade template calibrated specifically for Roleplay tasks.
 
-Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/realistic-food-image-generator
+Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/urban-casual-confidence
 
 --- TWEET 2 (191 chars) ---
 2/5 🔧 Calibration Details:
@@ -18,10 +18,10 @@ Establish an expert persona in the LLM runtime in seconds.
 3/5 📋 Prompt Preview:
 
 """
-Ultra-realistic food photography–style image of ${FOOD_NAME:Fried chicken tenders with f...
+Hyper-realistic portrait of a ${gender:man} in tailored casual wear (dark jeans, quality sweate...
 """
 
-Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/realistic-food-image-generator
+Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/urban-casual-confidence
 
 --- TWEET 4 (205 chars) ---
 4/5 💡 Execution Tip:
