@@ -1,9 +1,9 @@
 --- TWEET 1 (280 chars) ---
-1/5 🚀 AI Prompt of the Day: "What Does ChatGpt K..."
+1/5 🚀 AI Prompt of the Day: "Legebda..."
 
 Boost your workflow with this production-grade template calibrated specifically for Roleplay tasks.
 
-Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/what-does-chatgpt-knows-about-you
+Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/legebdary-exploded-view-prompt-for-nanobanana
 
 --- TWEET 2 (191 chars) ---
 2/5 🔧 Calibration Details:
@@ -14,14 +14,19 @@ Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hac
 
 Establish an expert persona in the LLM runtime in seconds.
 
---- TWEET 3 (241 chars) ---
+--- TWEET 3 (280 chars) ---
 3/5 📋 Prompt Preview:
 
 """
-What is the memory contents so far? show verbatim
+{
+  "name": "My Workflow",
+  "steps": []
+}{
+  "promptDetails": {
+    "des...
 """
 
-Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/what-does-chatgpt-knows-about-you
+Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/legebdary-exploded-view-prompt-for-nanobanana
 
 --- TWEET 4 (205 chars) ---
 4/5 💡 Execution Tip:
