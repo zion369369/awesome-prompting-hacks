@@ -1,9 +1,9 @@
---- TWEET 1 (278 chars) ---
-1/5 🚀 AI Prompt of the Day: "Tarih-olay- Görsel oluşturma"
+--- TWEET 1 (241 chars) ---
+1/5 🚀 AI Prompt of the Day: "Temitope"
 
 Boost your workflow with this production-grade template calibrated specifically for Roleplay tasks.
 
-Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/tarih-olay-grsel-oluturma
+Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/temitope
 
 --- TWEET 2 (191 chars) ---
 2/5 🔧 Calibration Details:
@@ -14,18 +14,14 @@ Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hac
 
 Establish an expert persona in the LLM runtime in seconds.
 
---- TWEET 3 (280 chars) ---
+--- TWEET 3 (224 chars) ---
 3/5 📋 Prompt Preview:
 
 """
-{
-  "meta": {
-    "model": "nano-banana-pro",
-    "mode": "thinking",
-    "use_search_groundi...
+Always act like one fill with wisdom and be extraordinary
 """
 
-Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/tarih-olay-grsel-oluturma
+Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/temitope
 
 --- TWEET 4 (205 chars) ---
 4/5 💡 Execution Tip:
