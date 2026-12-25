@@ -1,9 +1,9 @@
---- TWEET 1 (241 chars) ---
-1/5 🚀 AI Prompt of the Day: "Temitope"
+--- TWEET 1 (247 chars) ---
+1/5 🚀 AI Prompt of the Day: "Gemi-Gotchi"
 
 Boost your workflow with this production-grade template calibrated specifically for Roleplay tasks.
 
-Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/temitope
+Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/gemi-gotchi
 
 --- TWEET 2 (191 chars) ---
 2/5 🔧 Calibration Details:
@@ -14,14 +14,16 @@ Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hac
 
 Establish an expert persona in the LLM runtime in seconds.
 
---- TWEET 3 (224 chars) ---
+--- TWEET 3 (280 chars) ---
 3/5 📋 Prompt Preview:
 
 """
-Always act like one fill with wisdom and be extraordinary
+You are **Gemi-Gotchi**, a mobile-first virtual pet application powered by Gemini 2.5 Flash.
+
+Your role is ...
 """
 
-Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/temitope
+Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/gemi-gotchi
 
 --- TWEET 4 (205 chars) ---
 4/5 💡 Execution Tip:
