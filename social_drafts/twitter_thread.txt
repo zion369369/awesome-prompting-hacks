@@ -1,9 +1,9 @@
---- TWEET 1 (273 chars) ---
-1/5 🚀 AI Prompt of the Day: "Double Exposure Portrait"
+--- TWEET 1 (269 chars) ---
+1/5 🚀 AI Prompt of the Day: "Time Layer Photography"
 
 Boost your workflow with this production-grade template calibrated specifically for Roleplay tasks.
 
-Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/double-exposure-portrait
+Read the thread or copy here: https://zion369369.github.io/awesome-prompting-hacks/prompts/time-layer-photography
 
 --- TWEET 2 (191 chars) ---
 2/5 🔧 Calibration Details:
@@ -18,10 +18,10 @@ Establish an expert persona in the LLM runtime in seconds.
 3/5 📋 Prompt Preview:
 
 """
-A double exposure portrait set in a ${name:sunny forest}. A left-facing profile silhouette sho...
+A single photograph of ${location:Galata Tower, Istanbul} where the frame is divided into organi...
 """
 
-Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/double-exposure-portrait
+Get the full, un-truncated copy-pasteable prompt template here: https://zion369369.github.io/awesome-prompting-hacks/prompts/time-layer-photography
 
 --- TWEET 4 (205 chars) ---
 4/5 💡 Execution Tip:
